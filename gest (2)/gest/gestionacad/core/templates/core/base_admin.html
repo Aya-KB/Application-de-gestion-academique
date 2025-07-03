@@ -1,0 +1,31 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}Espace Administrateur{% endblock %}</title>
+    <link rel="stylesheet" href="{% static 'core/css/admin.css' %}">
+</head>
+<body>
+    <header>
+        <h1>Portail Administrateur</h1>
+        <nav>
+            <a href="{% url 'dashboard' %}">Accueil</a>
+            <a href="/admin/">Admin Django</a>
+            <a href="{% url 'logout' %}">Déconnexion</a>
+        </nav>
+        <hr>
+    </header>
+
+    <main>
+        {% block content %}
+        {% endblock %}
+    </main>
+
+    <footer>
+        <hr>
+        <p>&copy; 2025 - Gestion Académique</p>
+    </footer>
+</body>
+</html>

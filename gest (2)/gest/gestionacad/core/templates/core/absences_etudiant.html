@@ -1,0 +1,23 @@
+{% extends 'core/base_etudiant.html' %}
+
+{% block title %}Mes Absences{% endblock %}
+
+{% block content %}
+<h1>Mes Absences</h1>
+{% if absences %}
+    <table border="1">
+        <tr>
+            <th>Date</th>
+            <th>Justifiée</th>
+        </tr>
+        {% for absence in absences %}
+        <tr>
+            <td>{{ absence.date }}</td>
+            <td>{{ absence.justifiee|yesno:"Oui,Non" }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+{% else %}
+    <p>Aucune absence enregistrée.</p>
+{% endif %}
+{% endblock %}

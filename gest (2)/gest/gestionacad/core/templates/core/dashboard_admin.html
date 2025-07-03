@@ -1,0 +1,24 @@
+{% extends 'core/base_admin.html' %}
+
+{% block title %}Dashboard Admin{% endblock %}
+
+{% block content %}
+    <h2>Bienvenue Administrateur</h2>
+
+    <form action="{% url 'logout' %}" method="post" style="margin-top: 10px;">
+        {% csrf_token %}
+        <button type="submit">Se déconnecter</button>
+    </form>
+    
+    <hr>
+    <h3>Statistiques générales</h3>
+    <ul>
+        <li><strong>Nombre total d’utilisateurs :</strong> {{ total_users }}</li>
+        <li><strong>Nombre total d’étudiants :</strong> {{ total_students }}</li>
+        <li><strong>Nombre total de professeurs :</strong> {{ total_professors }}</li>
+    </ul>
+
+    <p style="margin-top: 20px;">
+        <a href="/admin/">Accéder à l'administration Django</a>
+    </p>
+{% endblock %}

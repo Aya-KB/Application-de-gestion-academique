@@ -1,0 +1,16 @@
+{% extends 'core/base_etudiant.html' %}
+
+{% block title %}Discipline{% endblock %}
+
+{% block content %}
+    <h1>Historique de discipline</h1>
+    {% if discipline %}
+        <ul>
+        {% for obs in discipline %}
+            <li>{{ obs.date }} : {{ obs.observation }}</li>
+        {% endfor %}
+        </ul>
+    {% else %}
+        <p>Aucune observation disciplinaire enregistrée.</p>
+    {% endif %}
+{% endblock %}

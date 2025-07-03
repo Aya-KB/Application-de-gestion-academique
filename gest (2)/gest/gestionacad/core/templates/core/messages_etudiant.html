@@ -1,0 +1,16 @@
+{% extends 'core/base_etudiant.html' %}
+
+{% block title %}Messages{% endblock %}
+
+{% block content %}
+    <h1>Mes Messages</h1>
+    {% if messages %}
+        <ul>
+        {% for msg in messages %}
+            <li>{{ msg.date }} : {{ msg.contenu }}</li>
+        {% endfor %}
+        </ul>
+    {% else %}
+        <p>Aucun message pour l'instant.</p>
+    {% endif %}
+{% endblock %}

@@ -1,0 +1,40 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}Portail Étudiant{% endblock %}</title>
+
+    <!-- Lien vers le CSS principal des étudiants -->
+    <link rel="stylesheet" href="{% static 'core/css/etudiant.css' %}">
+
+    <!-- Bloc pour styles supplémentaires -->
+    {% block extra_head %}{% endblock %}
+</head>
+<body>
+    <header>
+        <h1>Portail de l'étudiant</h1>
+        <nav>
+            <a href="{% url 'dashboard' %}">Accueil</a> |
+            <a href="{% url 'notes_etudiant' %}">Notes</a> |
+            <a href="{% url 'absences_etudiant' %}">Absences</a> |
+            <a href="{% url 'emploi_etudiant' %}">Emploi du temps</a> |
+            <a href="{% url 'liste_matieres' %}">Cours</a> |
+            <a href="{% url 'discipline_etudiant' %}">Discipline</a> |
+            <a href="{% url 'messages_etudiant' %}">Messages</a>
+        </nav>
+        <hr>
+    </header>
+
+    <main>
+        {% block content %}
+        {% endblock %}
+    </main>
+
+    <footer>
+        <hr>
+        <p>&copy; 2025 - Gestion Académique</p>
+    </footer>
+</body>
+</html>

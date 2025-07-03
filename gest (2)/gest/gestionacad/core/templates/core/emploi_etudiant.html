@@ -1,0 +1,16 @@
+{% extends 'core/base_etudiant.html' %}
+
+{% block title %}Emploi du temps{% endblock %}
+
+{% block content %}
+    <h2>Mon emploi du temps</h2>
+
+    {% if emploi %}
+        <p><strong>Niveau :</strong> {{ emploi.niveau }}</p>
+        <a href="{{ emploi.fichier.url }}" target="_blank">Voir le fichier</a>
+    {% else %}
+        <p>Aucun emploi du temps disponible.</p>
+    {% endif %}
+
+    <p><a href="{% url 'dashboard' %}">← Retour au tableau de bord</a></p>
+{% endblock %}

@@ -1,0 +1,15 @@
+{% extends 'core/base_etudiant.html' %}
+
+{% block content %}
+<h1>Choisissez une matière</h1>
+<ul>
+    {% for matiere in matieres %}
+        <li>
+            <a href="{% url 'cours_etudiant' matiere=matiere %}">{{ matiere }}</a>
+        </li>
+    {% empty %}
+        <li>Aucune matière disponible.</li>
+    {% endfor %}
+</ul>
+<a href="{% url 'dashboard' %}">← Retour au tableau de bord</a>
+{% endblock %}

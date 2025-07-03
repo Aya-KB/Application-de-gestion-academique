@@ -1,0 +1,68 @@
+body {
+    background-color: #f0f4f8;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    height: 100vh;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    text-align: center;
+    background-color: white;
+    padding: 40px 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 80, 150, 0.1);
+}
+
+h1 {
+    color: #00509e;
+    margin-bottom: 15px;
+}
+
+p {
+    font-size: 1.1em;
+    margin-bottom: 25px;
+    color: #333;
+}
+
+.buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #007acc;
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #005f99;
+}
+.logo {
+    width: 400px;  
+    height: auto;
+    display: block;
+    margin: 0 auto 20px;
+}
+
+
+
+.school-name {
+    font-size: 1.4em;
+    color: #00509e;
+    margin-top: 0;
+    margin-bottom: 30px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}

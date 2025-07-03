@@ -1,0 +1,10 @@
+{% extends 'core/base_login.html' %}
+{% block title %}Connexion Étudiant{% endblock %}
+{% block content %}
+<h2>Connexion Étudiant</h2>
+<form method="post">
+  {% csrf_token %}
+  {{ form.as_p }}
+  <button type="submit">Se connecter</button>
+</form>
+{% endblock %}

@@ -1,0 +1,23 @@
+{% extends 'core/base_etudiant.html' %}
+
+{% block title %}Cours - {{ matiere }}{% endblock %}
+
+{% block content %}
+    <h1>Cours pour la matière : {{ matiere }}</h1>
+
+    {% if cours_list %}
+        <ul>
+            {% for cours in cours_list %}
+                <li>
+                    {{ cours.titre }} - 
+                    <a href="{{ cours.fichier.url }}" download>Télécharger</a>
+                </li>
+            {% endfor %}
+        </ul>
+    {% else %}
+        <p>Aucun cours disponible pour cette matière.</p>
+    {% endif %}
+
+    <a href="{% url 'liste_matieres' %}">← Retour aux matières</a><br>
+    <a href="{% url 'dashboard' %}">← Retour au tableau de bord</a>
+{% endblock %}

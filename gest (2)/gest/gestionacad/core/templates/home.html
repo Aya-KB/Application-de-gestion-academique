@@ -1,0 +1,25 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <title>Accueil - Gestion Académique</title>
+    <link rel="stylesheet" href="{% static 'core/css/home.css' %}">
+</head>
+<body>
+    <div class="container">
+        <img src="{% static 'core/images/logo.png' %}" alt="Logo de l'établissement" class="logo">
+
+        <h2 class="school-name">ECOLE SUPERIEUR D'INGENIEURE</h2>
+
+        <h1>Bienvenue dans votre espace de gestion académique</h1>
+        <p>Choisissez votre type de connexion :</p>
+
+        <div class="buttons">
+            <a href="{% url 'login_student' %}" class="btn">Connexion Étudiant</a>
+            <a href="{% url 'login_professor' %}" class="btn">Connexion Professeur</a>
+            <a href="{% url 'login_admin' %}" class="btn">Connexion Administrateur</a>
+        </div>
+    </div>
+</body>
+</html>

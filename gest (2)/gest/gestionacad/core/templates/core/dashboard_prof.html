@@ -1,0 +1,25 @@
+{% extends 'core/base_prof.html' %}
+
+{% block title %}Portail Professeur{% endblock %}
+
+{% block content %}
+<h1>Bienvenue Professeur {{ professeur.user.get_full_name }}</h1>
+
+{% if professeur.photo %}
+    <img src="{{ professeur.photo.url }}" alt="Photo de {{ professeur.user.get_full_name }}" style="width:150px; height:150px; object-fit: cover;">
+{% else %}
+    <p>Pas de photo disponible</p>
+{% endif %}
+
+
+
+
+
+<p><strong>Grade :</strong> {{ professeur.grade }}</p>
+<p><strong>Département :</strong> {{ professeur.departement }}</p>
+<p><strong>Téléphone :</strong> {{ professeur.telephone }}</p>
+<p><strong>Bureau :</strong> {{ professeur.bureau }}</p>
+<p><strong>Site web :</strong> <a href="{{ professeur.site_web }}" target="_blank">{{ professeur.site_web }}</a></p>
+<p><strong>LinkedIn :</strong> <a href="{{ professeur.linkedin }}" target="_blank">{{ professeur.linkedin }}</a></p>
+
+{% endblock %}
